@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { loginUser, clearAuthError } from "../redux/slice/authslice";
 import { useNavigate, Link } from "react-router-dom";
+import { toggleTheme } from "../redux/slice/themeslice";
+
 import { motion } from "framer-motion";
 import {
   FaEnvelope,
@@ -24,6 +26,7 @@ export default function Login() {
     email: false,
     password: false,
   });
+  const mode = useSelector((state) => state.theme.mode);
 
   // Redirect if already logged in
   useEffect(() => {

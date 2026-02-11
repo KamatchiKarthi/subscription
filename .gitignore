@@ -1,0 +1,12 @@
+#logs
+*.logs
+
+
+#node modules
+client/node_modules
+server/node_modules
+
+
+#eniveronment variable
+client/.env
+server/.env
